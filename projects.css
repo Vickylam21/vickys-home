@@ -1,0 +1,26 @@
+#projectModal{width:min(1060px,94vw);max-width:1060px;max-height:92dvh;padding:36px 48px;background:#f6f0df;color:#45523d;overscroll-behavior:contain;scrollbar-gutter:stable;line-height:1.9}
+#projectModal>.eyebrow{font-size:11px;letter-spacing:2.5px;padding-right:30px;color:#687655}
+#projectModal>.close{position:fixed;z-index:3;top:calc(4dvh + 12px);right:max(calc((100vw - 1060px)/2 + 15px),calc(3vw + 14px));width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#e4e5cf;color:#45523d;padding:0;font-size:24px;border:1px solid #7d8a6644}
+#projectModal .project-book{border-left:0;padding:0;margin-top:26px}
+#projectModal h2{max-width:860px;font-family:'Nunito','PingFang SC',sans-serif;font-size:clamp(25px,3.4vw,38px);line-height:1.45;letter-spacing:.5px;font-weight:700;margin:10px 0 18px;color:#3c4d35;text-wrap:balance}
+#projectModal .book-index{font-family:'Nunito',sans-serif;font-weight:700;font-size:12px;letter-spacing:3px;color:#71825b}
+#projectSummary{font-size:16px;line-height:2;max-width:830px;color:#687158;margin:0}
+#projectTags{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0 24px}
+#projectTags span{font-size:12px;background:#e4e6d2;color:#586b43;border-radius:25px;padding:5px 12px}
+#projectFigure{margin:26px 0 32px;background:none;border-radius:8px;overflow:hidden}
+#projectFigure[hidden]{display:none}
+#projectImage{width:100%;height:auto;display:block;border-radius:8px;border:1px solid #bcc4ac}
+#projectCaption{font-size:12px;color:#7b826b;padding-top:11px;text-align:center;letter-spacing:.5px}
+#projectSections{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px;margin-top:30px}
+#projectSections section{padding:23px 0 25px;border-top:1px solid #b6bca166;min-width:0}
+#projectSections h3{font-size:18px;line-height:1.6;font-weight:700;color:#455638;margin:0 0 13px}
+#projectSections p{font-size:15px;line-height:2.05;color:#6b725d;white-space:pre-line;margin:0}
+#projectNav{gap:9px;margin-top:24px;padding-bottom:21px;border-bottom:1px solid #b6bca166}
+#projectNav button{width:42px;height:40px;font-family:'Nunito',sans-serif;font-size:14px;border:1px solid #aeb89c55;position:relative}
+#projectNav button[aria-pressed=true]{background:#526647;color:#f6f0df}
+#projectSource{font-size:12px;line-height:1.8;color:#7a826c;margin:20px 0 0;max-width:800px}
+#projectSource[hidden]{display:none}
+#projectModal .project-note{margin:24px 0 0;padding-top:20px;border-top:1px solid #b6bca166;color:#818a71;font-size:12px}
+@media(max-width:650px){#projectModal{padding:32px 24px;width:94vw}#projectModal>.eyebrow{font-size:10px;letter-spacing:1.4px}#projectModal>.close{right:calc(3vw + 10px);top:calc(4dvh + 9px);width:35px;height:35px;font-size:22px}#projectModal h2{font-size:26px;text-wrap:initial}#projectSections{grid-template-columns:1fr;gap:0}#projectSummary{font-size:15px}#projectSections p{font-size:15px}#projectSections h3{font-size:18px}#projectNav{gap:8px}#projectNav button{width:34px;height:36px}#projectFigure{margin-top:20px}#projectTags{gap:7px}#projectTags span{font-size:11px;padding:4px 10px}}
+
+#projectImageLink{display:block;border-radius:8px}#projectImageLink:focus-visible{outline:3px solid #526647;outline-offset:5px}
